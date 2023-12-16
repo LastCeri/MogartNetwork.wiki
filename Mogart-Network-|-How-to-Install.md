@@ -23,7 +23,7 @@ let's enter the code: "npm install react-router-dom" from the Terminal.
 
 `npm install -D tailwindcss`
 `npx tailwindcss init`
-veya
+OR
 `npm install @mui/icons-material @mui/material @emotion/styled @emotion/react`
 
 ### For Icons etc. for Design on our website

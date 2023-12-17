@@ -29,6 +29,7 @@ OR
 ### For Icons etc. for Design on our website
 
 let's enter the code: `npm install --save @fortawesome/free-solid-svg-icons` from the Terminal.
+
 let's enter the code: `npm install --save @fortawesome/react-fontawesome` from the Terminal.
 
 ***

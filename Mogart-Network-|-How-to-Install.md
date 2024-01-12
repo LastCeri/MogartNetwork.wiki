@@ -2,6 +2,7 @@ Hello, first of all, you are here to develop the Platform, let's start step by s
 
 You can start by creating the project with your own custom name or you can Fork it from Github.
 
+> After downloading the project from GitHub, you can run the `npm install` command in the terminal to install the necessary packages. Once the installation is complete, you can start the client-side by running npm start. To run both the server and client sides, you can use the `npm starthost` command.
 ## If we start with your own project
 
 let's enter the code: `npx create-react-app "enter your own project name"` from the Terminal.
@@ -52,3 +53,5 @@ let's enter the code: `npm install firebase` from the Terminal.
 
 ### If you want to run the website's BackEnd server on the same project 
 let's enter the code: `npm install concurrently` from the Terminal.
+
+Next, let's start the index.cjs inside the ServerMogart folder using the `npm run hostandstart` command. It will run with the default server port and address settings.
